@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "email": "nayera@gmail.com",
+    "password": "Nayera25",
+    "name": "Nayera Shaaban",
+    "age": "21"
+  },
+   {
+    "id": 2,
+    "email": "nayera324@gmail.com",
+    "password": "Nayera",
+    "name": "Nayera",
+    "age": "24"
+  },
+   {
+    "email": "shaaban@gmail.com",
+    "password": "shaaban",
+    "name": "Nayera Shaaban",
+    "age": "53"
+  }
+]
